@@ -4,10 +4,13 @@
 
 <p align="center">
   <a href="https://younes-elbayoumi.itch.io">
-    <img src="https://img.shields.io/badge/itch.io-Play%20My%20Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io" />
+    <img src="https://img.shields.io/badge/itch.io-Play%20All%20My%20Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io" />
+  </a>
+  <a href="https://younes-elbayoumi.itch.io/outta-beans-outta-luck">
+    <img src="https://img.shields.io/badge/Outta%20Beans%20Outta%20Luck-Free%20(EXE%20%2B%20APK)-F6C453?style=for-the-badge&logo=godotengine&logoColor=111111" alt="Outta Beans Outta Luck" />
   </a>
   <a href="https://younes-elbayoumi.itch.io/dar-al-samt">
-    <img src="https://img.shields.io/badge/Dar%20Al--Samt-Free%20Download%20(EXE%20%2B%20APK)-D4AF6A?style=for-the-badge&logo=godotengine&logoColor=111111" alt="Dar Al-Samt" />
+    <img src="https://img.shields.io/badge/Dar%20Al--Samt-Free%20(EXE%20%2B%20APK)-9B1C1C?style=for-the-badge&logo=godotengine&logoColor=white" alt="Dar Al-Samt" />
   </a>
 </p>
 
@@ -15,33 +18,36 @@
 
 ### 👨‍💻 About Me | نبذة عني
 
-- 🎮 **Indie Game Developer & Programmer** focused on **3D Psychological Horror** and atmospheric interactive experiences.
-- ⚙️ Building cross-platform **Windows (EXE)** and **Android (APK)** games with **Godot 4**, engineered to run smoothly even on low-spec hardware (4GB RAM PCs & mobile devices).
-- 🇪🇬 **يونس البيومي (youneselbauomy)** — مطوّر ألعاب مستقلة ومبرمج؛ أصمّم وأبرمج ألعاب رعب ثلاثية الأبعاد بهوية عربية وأداء خفيف للكمبيوتر والهاتف.
+- 🎮 **Indie Game Developer & Programmer** building **3D Simulation & Psychological Horror Games** with **Godot 4**.
+- ⚙️ Cross-platform **Windows (EXE)** and **Android (APK)** developer focused on authentic Egyptian worlds and smooth performance on low-spec devices.
+- 🇪🇬 **يونس البيومي (youneselbauomy)** — مطوّر ألعاب مستقلة ومبرمج؛ أصمّم وأبرمج ألعاب ثلاثية الأبعاد بهوية عربية وأداء خفيف للكمبيوتر والأندرويد.
 
 ---
 
-### 🕯️ Featured Release — Dar Al-Samt (دارُ الصَّمت)
+### 🎮 Released Games | الألعاب المنشورة (Free on itch.io)
 
-<p align="center">
-  <a href="https://younes-elbayoumi.itch.io/dar-al-samt">
-    <img src="./dar_alsamt_cover.png" alt="Dar Al-Samt — 3D Arabic Psychological Horror" width="540" />
-  </a>
-</p>
-
-<p align="center">
-  <em>"The mirror does not create ghosts... it reflects the truth you ran away from."</em><br />
-  <strong>«المرآة لا تصنع الأشباح... بل تعكس الحقيقة التي هربتَ منها»</strong>
-</p>
-
-| Detail | Info |
-| :--- | :--- |
-| **Title** | **Dar Al-Samt — دارُ الصَّمت** |
-| **Genre** | 3D First-Person Psychological Horror / Survival |
-| **Engine** | Godot 4 (GL Compatibility — Ultra-Optimized) |
-| **Platforms** | Windows 64-bit (.exe) & Android (.apk) |
-| **Price** | **Free** |
-| **Download** | 👉 **[Download Free on itch.io](https://younes-elbayoumi.itch.io/dar-al-samt)** |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://younes-elbayoumi.itch.io/outta-beans-outta-luck">
+        <img src="./foul_cover.png" alt="Outta Beans, Outta Luck! — إن خلص الفول..." width="100%" />
+      </a><br />
+      <h3>🍲 Outta Beans, Outta Luck! — إن خلص الفول...</h3>
+      <p><em>3D Egyptian Street Food &amp; Foul Cart Simulator (v2.2)</em><br />محاكي عربية الفول المصرية ثلاثي الأبعاد</p>
+      <p><strong>Windows (.exe) &amp; Android (.apk) • Free • Arabic &amp; English</strong></p>
+      <p>👉 <a href="https://younes-elbayoumi.itch.io/outta-beans-outta-luck"><strong>Download Free on itch.io</strong></a></p>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://younes-elbayoumi.itch.io/dar-al-samt">
+        <img src="./dar_alsamt_cover.png" alt="Dar Al-Samt — دارُ الصَّمت" width="100%" />
+      </a><br />
+      <h3>🕯️ Dar Al-Samt — دارُ الصَّمت</h3>
+      <p><em>3D First-Person Psychological Horror (v1.2)</em><br />لعبة رعب نفسي عربية ثلاثية الأبعاد</p>
+      <p><strong>Windows (.exe) &amp; Android (.apk) • Free • Arabic</strong></p>
+      <p>👉 <a href="https://younes-elbayoumi.itch.io/dar-al-samt"><strong>Download Free on itch.io</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -60,5 +66,5 @@
 ---
 
 <p align="center">
-  🎮 Explore all releases on <a href="https://younes-elbayoumi.itch.io"><strong>itch.io</strong></a>
+  🎮 Explore all releases on <a href="https://younes-elbayoumi.itch.io"><strong>younes-elbayoumi.itch.io</strong></a>
 </p>
